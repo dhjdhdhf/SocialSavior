@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="选择角色"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp"/>
+
+    <RadioGroup
+        android:id="@+id/rgPromptRole"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="16dp">
+
+        <RadioButton
+            android:id="@+id/rbPromptDefault"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="默认" />
+
+        <RadioButton
+            android:id="@+id/rbPromptFriend"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="朋友" />
+
+        <RadioButton
+            android:id="@+id/rbPromptColleague"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="同事" />
+
+        <RadioButton
+            android:id="@+id/rbPromptLover"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="恋人" />
+    </RadioGroup>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="自定义 Prompt (System Message)"
+        android:textSize="14sp"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText
+        android:id="@+id/edtCustomPrompt"
+        android:layout_width="match_parent"
+        android:layout_height="300dp"
+        android:hint="输入该角色的专属 Prompt..."
+        android:gravity="top"
+        android:background="@android:drawable/edit_text"
+        android:padding="8dp"
+        android:inputType="textMultiLine" />
+</LinearLayout>
